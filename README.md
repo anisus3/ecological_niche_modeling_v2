@@ -38,3 +38,13 @@ Adjust region names/paths inside scripts as needed before execution.
 # Citation
 - Cite BIOMOD2 (Thuiller et al.) for modeling, WorldClim for climate layers, and C3S Land Cover (Sentinel-3) for land cover products.  
 - Include GBIF/iNaturalist data DOIs for occurrence records used. Add your species/region-specific citation as appropriate in publications.
+
+## Version 2
+
+This version introduces:
+
+- Spatial block-permutation null models (300 × 300 km, 100 replicates)
+- Model performance comparison using AUC, TSS and LOOIC proxy
+- Refactored modular workflow
+
+See Methods section of the manuscript for detailed description.
